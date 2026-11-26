@@ -1,0 +1,5 @@
+payer,status,network,prior_auth_specialties
+Blue Ridge PPO,active,in_network,Orthopedics
+Summit Medicaid,active,in_network,Orthopedics;Dermatology
+Harbor Medicare,active,in_network,
+Prairie Indemnity,inactive,out_of_network,All

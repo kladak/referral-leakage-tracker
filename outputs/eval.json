@@ -1,0 +1,93 @@
+{
+  "n_docs": 10,
+  "micro_precision": 0.989,
+  "micro_recall": 0.978,
+  "per_field": [
+    {
+      "field": "patient_name",
+      "tp": 9,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9,
+      "recall": 0.9
+    },
+    {
+      "field": "dob",
+      "tp": 9,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9
+    },
+    {
+      "field": "referring_provider",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "field": "specialty",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "field": "urgency",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "field": "reason",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "field": "date_received",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "field": "payer",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "field": "member_id",
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  ],
+  "misses": [
+    {
+      "referral_id": "REF-004",
+      "field": "patient_name",
+      "gold": "Alex Rivera",
+      "pred": "Alex R1vera"
+    },
+    {
+      "referral_id": "REF-008",
+      "field": "dob",
+      "gold": "1973-08-21",
+      "pred": null
+    }
+  ]
+}

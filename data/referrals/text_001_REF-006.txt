@@ -1,0 +1,23 @@
+SYNTHETIC DEMO DATA — NOT A REAL PATIENT RECORD — tennr-demo
+
+From: portal@northshore-specialty.example (SYNTHETIC)
+To: intake@northshore-specialty.example (SYNTHETIC)
+Subject: New specialist referral REF-006
+Date: 2026-11-12
+
+A referring provider submitted this referral through the clinic portal.
+
+Referral ID: REF-006
+Patient Name: Casey Nguyen
+DOB: 1978-09-09
+Referring Provider: Dr. Chris Patel
+Specialty requested: Gastroenterology
+Urgency: urgent
+Reason for referral: suspected GI bleed
+Date received: 2026-11-12
+Payer: Prairie Indemnity
+Member ID: PI-0099
+
+Please extract the fields, check eligibility, and route. Flag the referral if no visit is scheduled within 7 days.
+
+SYNTHETIC DEMO DATA — invented names, not real patients, no PHI

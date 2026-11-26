@@ -1,0 +1,4 @@
+All files under data/ are SYNTHETIC DEMO DATA.
+Names, dates of birth, member IDs, clinics, and payers were invented for this demo.
+There is no real patient information, no PHI, no IRB data, and no Garza research data.
+Demo as-of date used for leakage calculations: 2026-11-25.

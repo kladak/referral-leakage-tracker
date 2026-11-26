@@ -1,0 +1,11 @@
+referral_id,patient_name,specialty,urgency,date_received,age_days,match_status,payer,eligibility_status,prior_auth_required,route_queue,followup_task
+REF-001,Jordan Hale,Cardiology,urgent,2026-10-28,28,leaked,Blue Ridge PPO,eligible,False,urgent_queue,Follow up on REF-001 (Jordan Hale): Cardiology referral received 2026-10-28 (28 days ago) still has no scheduled visit. Call the referring office and offer the next open slot.
+REF-002,Sam Ortega,Gastroenterology,routine,2026-11-03,22,scheduled,Summit Medicaid,eligible,False,scheduled,
+REF-003,Riley Chen,Cardiology,routine,2026-11-10,15,leaked,Blue Ridge PPO,eligible,False,leakage_followup,Follow up on REF-003 (Riley Chen): Cardiology referral received 2026-11-10 (15 days ago) still has no scheduled visit. Call the referring office and offer the next open slot.
+REF-004,Alex R1vera,Endocrinology,routine,2026-11-01,24,scheduled,Harbor Medicare,eligible,False,scheduled,
+REF-005,Morgan Blake,Dermatology,urgent,2026-11-20,5,pending,Summit Medicaid,eligible_prior_auth,True,prior_auth_queue,"Watch REF-005: no visit yet, 2 day(s) left before the 7-day leakage flag."
+REF-006,Casey Nguyen,Gastroenterology,urgent,2026-11-12,13,leaked,Prairie Indemnity,ineligible,False,eligibility_hold,Follow up on REF-006 (Casey Nguyen): Gastroenterology referral received 2026-11-12 (13 days ago) still has no scheduled visit. Call the referring office and offer the next open slot.
+REF-007,Taylor Brooks,Cardiology,routine,2026-11-04,21,leaked,Harbor Medicare,eligible,False,leakage_followup,Follow up on REF-007 (Taylor Brooks): Cardiology referral received 2026-11-04 (21 days ago) still has no scheduled visit. Call the referring office and offer the next open slot.
+REF-008,Quinn Das,Endocrinology,routine,2026-11-08,17,scheduled,Blue Ridge PPO,eligible,False,scheduled,
+REF-009,Jamie Farouk,Cardiology,urgent,2026-11-18,7,scheduled,Blue Ridge PPO,eligible,False,scheduled,
+REF-010,Avery Kim,Orthopedics,routine,2026-11-02,23,leaked,Summit Medicaid,eligible_prior_auth,True,prior_auth_queue,Follow up on REF-010 (Avery Kim): Orthopedics referral received 2026-11-02 (23 days ago) still has no scheduled visit. Call the referring office and offer the next open slot.
